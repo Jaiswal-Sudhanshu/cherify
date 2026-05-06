@@ -1,73 +1,78 @@
-# React + TypeScript + Vite
+<div align="center">
+  <br />
+  <h1>🖥️ Cherify</h1>
+  <p>
+    <strong>A high-performance, production-grade ASCII image generation engine.</strong>
+  </p>
+  <p>
+    <a href="https://cherify.vercel.app/"><b>View Live Deployment</b></a>
+  </p>
+  <br />
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
 
-Currently, two official plugins are available:
+**Cherify** is an advanced, client-side web application designed to transform standard images into meticulously detailed ASCII art. Engineered with a focus on absolute performance and typographical fidelity, the application leverages raw HTML5 Canvas processing to perform per-pixel luminance mapping in real-time. 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Far from a simple novelty script, Cherify is built with a scalable architecture, a polished modern aesthetic, and zero reliance on heavy CSS libraries. It natively supports export functionalities for TXT, inline-styled HTML, PNG, and SVG formats.
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Experience the engine live:** [https://cherify.vercel.app/](https://cherify.vercel.app/)
 
-## Expanding the ESLint configuration
+## ✨ Core Capabilities
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Ultra-Fidelity Photorealistic Engine:** Push outputs up to 500px in resolution with font sizes as small as 2px, creating ASCII grids so dense they replicate high-definition photography.
+- **Dynamic Chromatic Mapping:** Support for both classic monochromatic shading and 1:1 RGB pixel color replication.
+- **Parametric Controls:** Real-time algorithmic adjustments including Contrast, Brightness, and Character Density Thresholding.
+- **Instantaneous Export Layer:** Seamlessly copy output to your clipboard or download directly as `.txt`, `.html`, `.png`, or `.svg` architectures without server round-trips.
+- **Curated Rendering Profiles:** Hot-swappable algorithm presets (`Standard`, `Retro Green`, `Dense`, `Cinematic`, and `Photorealistic`) allowing for instant style adaptation.
+- **Premium Terminal UI:** A custom-engineered, CSS-variable-driven interface supporting instantaneous Light/Dark environment toggles over a deep slate and emerald green palette.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🏗️ Technical Architecture
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Cherify is built utilizing a strict, type-safe stack designed for maintainability and edge-network deployments:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Framework:** React 18
+- **Build Tool:** Vite (Optimized for ultra-fast HMR and minified bundle sizes)
+- **Language:** TypeScript (Strict Mode enabled)
+- **Styling:** Modular Vanilla CSS (No bloated frameworks; deep usage of CSS tokens and glassmorphism properties)
+- **DOM-to-Image:** `html-to-image` dependency for pure client-side rasterization of DOM layouts.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Local Development
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+To run the Cherify engine on your local development environment:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Jaiswal-Sudhanshu/cherify.git
+   cd cherify
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Initialize the local server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Compile for production:**
+   ```bash
+   npm run build
+   ```
+
+## 👨‍💻 Engineering & Authorship
+
+Developed and engineered by **Sudhanshu Jaiswal**.
+
+- **GitHub:** [@Jaiswal-Sudhanshu](https://github.com/Jaiswal-Sudhanshu)
+- **Production URL:** [https://cherify.vercel.app/](https://cherify.vercel.app/)
+
+---
+
+<div align="center">
+  <sub>Built with precision. 2026.</sub>
+</div>
